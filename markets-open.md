@@ -13,9 +13,15 @@ You can always analyze your own data. All you need is a file of daily closes, wi
 
 A free account holds three stored datasets of up to 5,000 bars each. The current numbers are at marketzeitgeist.com/docs/plans-and-limits.
 
+## In the application, during the free trial
+
+During your free trial the application opens every market it offers. You search for a market by its name and scan it, without a file of your own.
+
+After the trial the free plan works with your own closes.
+
 ## Markets by their id
 
-The engine also has price feeds of its own. There you name a market by its id, and the engine brings the closes itself.
+Outside the application, through the API or an AI assistant, you name a market by its id, and the engine brings the closes itself.
 
 This is a feature of its own, called market data. No plan includes it today. It is granted on request. The page "Market data by id" at marketzeitgeist.com/docs says how.
 
